@@ -1,4 +1,4 @@
-# Intro
+# Préambule
 Cette page a pour but de lister de manière exhaustive les modifications que les versions FR-JP apportent à Pokémon Version Rouge et Pokémon Version Bleue. Tous les changements listés sur cette page prennent comme point de référence les versions françaises officielles.
 
 Pour comprendre les changements, il faut comprendre la timeline des sorties des jeux de cette génération de Pokémon.
