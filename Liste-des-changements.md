@@ -83,6 +83,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Les Pokémon proposés et leurs prix sont différents. Consultez la liste exhaustive sur [cette page](https://altissimo1.github.io/Main-Series/Kanto-Locations/celadon-city.html?rgby).
 
 ## Fonctionnalités hors scope
+### Intro
 - L’année du copyright sur l’écran titre n’a pas été modifié depuis les versions françaises. Je ne savais pas quoi mettre à la place et j’ai décidé que les dates 1995-1999 représentent bien la période entre la sortie originale de la version japonaise et celle de la version française.
 ### Modifications graphiques
 - Ont été préservés les changements de disposition de menus qui ont été fait pour accommoder l’espace pris par le texte écrit avec l’alphabet latin. Notamment, ces tutoriels n’ont pas été suivis :
