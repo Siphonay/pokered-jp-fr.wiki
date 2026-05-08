@@ -72,7 +72,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
   - Le premier nom est RED, le second est GREEN.
   - Le troisième nom en japonais est ヒロシ *Hiroshi*, personnage rival de Sacha dans l’anime qui se prénomme Richie en VF. Le nom dans Bleue JP-FR est donc RICHIE.
 ### Emplacement des Pokémon sauvages
-- Les Pokémon exclusifs sont un mélange de ceux dans Rouge/Verte, ou les versions Rouge/Bleue internationales. Magmar et Elektek sont tous les deux indisponibles, mais Excelangue et Lippoutou sont trouvables à l’état sauvages.
+- Les Pokémon exclusifs sont un mélange de ceux dans Rouge/Verte, ou les versions Rouge/Bleue internationales. Magmar et Elektek sont tous les deux indisponibles, mais Excelangue et Lippoutou sont trouvables à l’état sauvage.
 - Pour une liste exhaustive des tables de rencontre, consultez [ce site](https://altissimo1.github.io/Main-Series/Kanto-Locations/index.html?rby).
 ### Échanges
 - Quasiment tous les échanges ont été modifiés. Suite à ces modifications, le dialogue disant que le Pokémon échangé a évolué n’est maintenant plus une erreur.
