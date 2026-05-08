@@ -14,7 +14,7 @@ Pour comprendre les changements, il faut comprendre la timeline des sorties des 
 
 La philosophie du projet Pokémon Version Rouge/Verte/Bleue FR-JP est de restaurer tout le contenu des trois jeux avant sa modification pour la localisation, comme s’ils provenaient d’un univers parallèle où ils étaient sortis simultanément en japonais et en français. J’ai essayé d’être le plus exhaustif possible, important des changements parfois obscurs et qui ont parfois pour seule trace de leur existence les différences dans le code des désassemblages de l’équipe [pret](https://pret.github.io/) et dérivés de ces derniers.
 
-Si vous trouvez un changement que j’ai manqué, n’hésitez pas à ouvrir une issue.
+Si vous trouvez un changement que j’ai manqué, n’hésitez pas à ouvrir une issue, pensez bien à lire la section "Hors scope" auparant.
 
 L’inspiration pour ce projet me vient de ma fascination pour ces versions japonaises originales, nourries dans mon enfance par les [informations](https://web.archive.org/web/20080915013600/http://www.p-pokemon.com/index/?page=menuvert) vagues, incomplètes, imprécises voire [erronées](https://web.archive.org/web/20080619033517/http://www.p-pokemon.com/index/?page=rumeurvert) que l’on pouvait lire à l’époque sur l’internet francophone.
 
@@ -81,8 +81,8 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Les Pokémon donnés par les dresseurs ayant ce dialogue donnent aussi des Pokémon qui évoluent à l’issue de l’échange. Le code pour les faire évoluer a été ré-implémenté.
 - M. Mime et Canarticho conservent leurs surnoms des versions Rouge/Bleue françaises. Tous les autres échanges modifiés ont des nouveaux surnoms. Je vous laisse les découvrir par vous même ou aller les trouver dans le code du jeu.
 - Consultez [cette page](https://bulbapedia.bulbagarden.net/wiki/In-game_trade#Pok%C3%A9mon_Blue_\(Japan\)) pour une liste exhaustive des échanges disponibles
-- Prix du Casino Rocket
--- Les Pokémon proposés et leurs prix sont différents. Consultez la liste exhaustive sur [cette page](https://altissimo1.github.io/Main-Series/Kanto-Locations/celadon-city.html?rgby)
+### Prix du Casino Rocket
+- Les Pokémon proposés et leurs prix sont différents. Consultez la liste exhaustive sur [cette page](https://altissimo1.github.io/Main-Series/Kanto-Locations/celadon-city.html?rgby)
 
 ## Fonctionnalités hors scope
 - L’année du copyright sur l’écran titre n’a pas été modifié depuis les versions françaises. Je ne savais pas quoi mettre à la place et j’ai décidé que les dates 1995-1999 représentent bien la période entre la sortie originale de la version japonaise et celle de la version française.
