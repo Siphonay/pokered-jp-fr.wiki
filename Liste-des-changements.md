@@ -10,7 +10,7 @@ Pour comprendre les changements, il faut comprendre la timeline des sorties des 
 - **28 septembre 1998** : sortie de Pokémon Red Version et Pokémon Blue Version aux États-Unis
   - Ces versions reprennent les changements de la version Bleue japonaise, ainsi que les contenus mutuellement exclusifs des versions Rouge/Verte japonaises, avec les exclusivités de la version Verte transposées sur la version Bleue. Le texte du jeu est traduit depuis celui de la version Bleue japonaise.
 - **5 octobre 1999** : sortie de Pokémon Version Rouge et Pokémon Version Bleue en Europe, y compris en France.
-  -À part la langue, le contenu du jeu est identique à la localisation en anglais.
+  - À part la langue, le contenu du jeu est identique à la localisation en anglais.
 
 La philosophie du projet Pokémon Version Rouge/Verte/Bleue FR-JP est de restaurer tout le contenu des trois jeux avant sa modification pour la localisation, comme s’ils provenaient d’un univers parallèle où ils étaient sortis simultanément en japonais et en français. J’ai essayé d’être le plus exhaustif possible, important des changements parfois obscurs et qui ont parfois pour seule trace de leur existence les différences dans le code des désassemblages de l’équipe [pret](https://pret.github.io/) et dérivés de ces derniers.
 
