@@ -35,7 +35,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Le logo Pokémon défile latéralement depuis la droite au lieu de défiler horizontalement depuis le haut et de vibrer sur place un petit moment.
 - Le nom de la version apparaît subitement au lieu de défiler latéralement depuis la droite.
 - Le dresseur est à gauche et le Pokémon à droite, au lieu de l’inverse.
-- Le sprite de dresseur a une pose différent, il ne tient pas de Pokéball qu’il fait rebondir dans sa main.
+- Le sprite de dresseur a une pose différente, il ne tient pas de Pokéball qu’il fait rebondir dans sa main.
 - Le pool de Pokémon défilants est différent dans la version Verte par rapport à celui de des versions japonaise et Internationale de Bleue.
 ### Noms prédéfinis
 - Le nom prédéfini "BLUE" (premier pour le rival dans Rouge, premier pour le joueur dans Bleue/Verte) est remplacé par "GREEN".
