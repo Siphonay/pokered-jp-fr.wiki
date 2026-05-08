@@ -84,8 +84,8 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 
 ## Fonctionnalités hors scope
 - L’année du copyright sur l’écran titre n’a pas été modifié depuis les versions françaises. Je ne savais pas quoi mettre à la place et j’ai décidé que les dates 1995-1999 représentent bien la période entre la sortie originale de la version japonaise et celle de la version française.
-### Modifications graphiques pour accommoder l’espace pris par l’alphabet latin.
-- Notamment ces tutoriels n’ont pas été suivis :
+### Modifications graphiques
+- Ont été préservés les changements de disposition de menus qui ont été fait pour accommoder l’espace pris par le texte écrit avec l’alphabet latin. Notamment, ces tutoriels n’ont pas été suivis :
   - [Restaurer la Carte japonaise](https://github.com/pret/pokered/wiki/Restore-Japanese-Town-Map)
   - [Restaurer la disposition japonaise du Pokédex](https://github.com/pret/pokered/wiki/Restoring-to-the-Japanese-Pokedex-Screen)
 ### Animations d’attaques
