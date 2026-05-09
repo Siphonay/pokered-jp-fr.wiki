@@ -60,10 +60,10 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Seuls deux dresseurs proposent un Pokémon identique dans la version Bleue japonaise, M. Mime et Canarticho. Leurs surnoms ont changé entre les versions Rouge/Verte japonaises et la version Bleue. J’ai donc changé leur surnoms dans Rouge/Verte JP-FR pour refléter ce changement. Je vous laisse les découvrir par vous même ou aller les trouver dans le code du jeu.
 - Les dresseurs qui proposent un Canarticho et un Excelangue utilisent le même dialogue que ceux qui proposent un Lippoutou et un Electrode.
 - Ce dialogue dit de manière erronée dans les versions Rouge/Bleue française que le Pokémon échangé à évolué, car ils sont traduits depuis la version Bleue japonaise ou c’est effectivement le cas. Dans Rouge/Verte JP-FR, ce dialogue a été re-traduit depuis le japonais original et ne mentionne plus d’évolution.
-# Grotte Inconnue
+### Grotte Inconnue
 - La grotte inconnue a son layout des versions Rouge/Verte japonaises.
 
-## Bleue JP-FR
+# Bleue JP-FR
 ### Noms prédéfinis
 - Joueur
   - Le second nom japonais est ツネカズ *Tsunekaz*, en référence à Tsunekazu Ishihara, producteur des jeux. Comme les noms サトシ *Satoshi* (Satoshi Tajiri) qui a été traduit en SACHA et シゲル *Shigeru* (Shigeru Miyamoto) qui a été traduit en REGIS, j’ai choisi le prénom KASSIM en suivant la pratique d’essayer d’évoquer vaguement le nom original graphiquement et phonétiquement.
