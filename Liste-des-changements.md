@@ -56,7 +56,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Le centre commercial de Céladopole ne vend pas de PV Plus.
 - L’emplacement des objets cachés des versions Rouge/Verte japonaises sont restaurés.
 ### Échanges
-- Le dresseur à l’entrée du souterrain de la Route 6 propose un Nidoran♂ contre un Nidoran♀, l’inverse des versions Rouge/Bleue internationales. Le surnom a été modifié en conséquence.
+- Le dresseur à l’entrée du souterrain de la Route 5 propose un Nidoran♂ contre un Nidoran♀, l’inverse des versions Rouge/Bleue internationales. Le surnom a été modifié en conséquence.
 - Seuls deux dresseurs proposent un Pokémon identique dans la version Bleue japonaise, M. Mime et Canarticho. Leurs surnoms ont changé entre les versions Rouge/Verte japonaises et la version Bleue. J’ai donc changé leur surnoms dans Rouge/Verte JP-FR pour refléter ce changement. Je vous laisse les découvrir par vous même ou aller les trouver dans le code du jeu.
 - Les dresseurs qui proposent un Canarticho et un Excelangue utilisent le même dialogue que ceux qui proposent un Lippoutou et un Electrode.
 - Ce dialogue dit de manière erronée dans les versions Rouge/Bleue française que le Pokémon échangé à évolué, car ils sont traduits depuis la version Bleue japonaise ou c’est effectivement le cas. Dans Rouge/Verte JP-FR, ce dialogue a été re-traduit depuis le japonais original et ne mentionne plus d’évolution.
