@@ -22,7 +22,13 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 
 ## Changements communs aux trois versions
 ### Intro 
+<img width="160" height="144" alt="presente_cgb_blue" src="https://github.com/user-attachments/assets/468f673e-e1ba-4880-bd99-fb73467bea84" />
+
 - Texte "PRESENTS" en dessous du logo de Game Freak, traduit en "PRESENTE"
+<img width="160" height="144" alt="title_cgb_red" src="https://github.com/user-attachments/assets/b64f91e2-8b1e-4e2b-b102-c50e6373f694" />
+<img width="160" height="144" alt="title_cgb_green" src="https://github.com/user-attachments/assets/30b90b57-ea0c-451c-aa62-62728f8ec310" />
+<img width="160" height="144" alt="title_cgb_blue" src="https://github.com/user-attachments/assets/9675cad0-c8d7-4db9-8cf5-60f20809185b" />
+
 - Mention JP-FR ajoutée à l’écran titre pour distinguer des ROMs non-modifiées
 
 ## Rouge/Verte JP-FR
@@ -38,48 +44,95 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 - Le sprite de dresseur a une pose différente, il ne tient pas de Pokéball qu’il fait rebondir dans sa main.
 - Le pool de Pokémon défilants est différent dans la version Verte par rapport à celui de des versions japonaise et Internationale de Bleue.
 ### Noms prédéfinis
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/0650264c-7196-4138-be8c-f39dd0bb1b88" />
+
 - Le nom prédéfini "BLUE" (premier pour le rival dans Rouge, premier pour le joueur dans Bleue/Verte) est remplacé par "GREEN".
 ### Graphismes des versions Rouge et Verte japonaises originales
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/59cd0e2b-f955-4818-afdf-47704032c2c6" />
+
 - Sprites des Pokémon
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/6faffbbb-6e0c-4bef-a03e-db57d9882e1a" />
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/14367436-33b6-45e5-bbe4-2e4f7e05f15c" />
+<br>
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/31cb9950-24f4-4bf0-86ad-8b52a5905da3" />
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/f06a1f74-26c9-4f0d-9f47-cc3d27c85a3c" />
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/2e066c0c-cda8-4f0f-80cd-a0d220ae73dc" />
+
 - Graphismes Super Game Boy
   - Bordure de Pokémon Version Verte
   - Palette de Pokémon Version Verte : les versions internationales de Bleue utilisent une palette identique à celle de Rouge. La version Verte originale a une teinte différente.
 - Bordure des fenêtres de menus et boîtes de texte
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/e9c63c29-1cda-4912-8fdf-e4e792fe5ef8" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/d0ffdc11-2a67-44ba-acc3-a4de1e6bc53e" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/86c225ca-ab66-42b8-8a68-fb736fbdce81" />
+
 - Tuiles de l’overworld
   - Les fleurs ont deux frames d’animations au lieu de trois.
   - Inscriptions "POKÉ", "SHOP", "ARN." conservées comme dans les jeux français.
 - Machine à sous de Pokémon Version Verte
 ### Pokédex
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/bb96c224-0a8f-479e-9039-8fab0918b6b1" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/920ac727-5212-4828-bf44-5c49c9f98f2e" />
+
 - Les descriptions de Pokédex ont été modifiées en japonais lors du passage de Rouge/Verte à Bleue. Ce sont celles de cette dernière version qui ont été traduites dans les versions internationales de Bleue. Les descriptions de Rouge/Verte ont finalement été traduites pour la première fois de Rouge Feu. Les descriptions de Pokédex dans Rouge/Verte JP-FR sont basées sur celle de la version française de Rouge Feu, réécrites pour respecter le style et la limite de caractères de la première génération.
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/8ef4d79d-87a2-46ec-873d-a18bd6b6b445" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/90cae612-7afd-49c9-b14e-e750ede5b6c0" />
+
 - Dans les versions Rouge/Verte japonaises, Porygon est connu comme le Pokémon シージー *Shījī* (*CG* pour Computer Graphics), il a été changée dans la version Bleue japonaise en Pokémon バーチャル *Bācharu* (*Virtual*, Virtuel en VF). Cette catégorie a été conservée pour le reste de la série. C’est à ma connaissance le seul Pokémon qui ait jamais changé de catégorie de cette façon. Pour refléter ce changement, dans Rouge/Verte JP-FR, Porygon est de catégorie CAO (conception assistée par ordinateur).
 ### Objets
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/c56b0497-082a-4243-a092-fa934559328c" />
+
 - Le centre commercial de Céladopole ne vend pas de PV Plus.
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/8286fc6a-9145-401f-bb47-da9cdaa37fd4" />
+
 - L’emplacement des objets cachés des versions Rouge/Verte japonaises sont restaurés.
 ### Échanges
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/fa553595-4556-4bef-bcb5-743aecf2e36e" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/4b67956d-f8f1-4a0e-b0b0-6275de165898" />
+
 - Le dresseur à l’entrée du souterrain de la Route 5 propose un Nidoran♂ contre un Nidoran♀, l’inverse des versions Rouge/Bleue internationales. Le surnom a été modifié en conséquence.
 - Seuls deux dresseurs proposent un Pokémon identique dans la version Bleue japonaise, M. Mime et Canarticho. Leurs surnoms ont changé entre les versions Rouge/Verte japonaises et la version Bleue. J’ai donc changé leur surnoms dans Rouge/Verte JP-FR pour refléter ce changement. Je vous laisse les découvrir par vous même ou aller les trouver dans le code du jeu.
 - Les dresseurs qui proposent un Canarticho et un Excelangue utilisent le même dialogue que ceux qui proposent un Lippoutou et un Electrode.
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/b535c84b-4582-490c-9327-1acdd0e5b265" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/d6cf3007-2a78-4969-983a-e37b00307c4b" />
+
 - Ce dialogue dit de manière erronée dans les versions Rouge/Bleue française que le Pokémon échangé à évolué, car ils sont traduits depuis la version Bleue japonaise ou c’est effectivement le cas. Dans Rouge/Verte JP-FR, ce dialogue a été re-traduit depuis le japonais original et ne mentionne plus d’évolution.
 ### Grotte Inconnue
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/3b054238-0191-4048-9630-55ba63d4b7df" />
+
 - La grotte inconnue a son layout des versions Rouge/Verte japonaises.
 
 ## Bleue JP-FR
 ### Noms prédéfinis
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/f5c5cbe9-5311-44d5-884b-1613eec38192" />
+
 - Joueur
   - Le second nom japonais est ツネカズ *Tsunekaz*, en référence à Tsunekazu Ishihara, producteur des jeux. Comme les noms サトシ *Satoshi* (Satoshi Tajiri) qui a été traduit en SACHA et シゲル *Shigeru* (Shigeru Miyamoto) qui a été traduit en REGIS, j’ai choisi le prénom KASSIM en suivant la pratique d’essayer d’évoquer vaguement le nom original graphiquement et phonétiquement.
   - Le troisième nom est un prénom masculin générique. J’ai choisi JULIEN en hommage à l’un des deux traducteurs des jeux, Julien Bardakoff.
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/91a07887-8949-4cd0-8657-7127b482a1a2" />
+
 - Rival
   - Le premier nom est RED, le second est GREEN.
   - Le troisième nom en japonais est ヒロシ *Hiroshi*, personnage rival de Sacha dans l’anime qui se prénomme Richie en VF. Le nom dans Bleue JP-FR est donc RICHIE.
 ### Emplacement des Pokémon sauvages
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/12f18278-b95c-4275-be57-cf37af0227ac" />
+
 - Les Pokémon exclusifs sont un mélange de ceux dans Rouge/Verte, ou les versions Rouge/Bleue internationales. Magmar et Elektek sont tous les deux indisponibles, mais Excelangue et Lippoutou sont trouvables à l’état sauvage.
 - Pour une liste exhaustive des tables de rencontre, consultez [ce site](https://altissimo1.github.io/Main-Series/Kanto-Locations/index.html?rby).
 ### Échanges
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/4c08a0b5-0b33-4673-9862-fd921aa65d30" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/30d933fb-bd0e-4764-ae8a-c18b1579505c" />
+
 - Quasiment tous les échanges ont été modifiés. Suite à ces modifications, le dialogue disant que le Pokémon échangé a évolué n’est maintenant plus une erreur.
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/87ea4044-274b-4ad5-90a6-46c6f04f9541" />
+
 - Les Pokémon donnés par les dresseurs ayant ce dialogue donnent aussi des Pokémon qui évoluent à l’issue de l’échange. Le code pour les faire évoluer a été ré-implémenté.
 - M. Mime et Canarticho conservent leurs surnoms des versions Rouge/Bleue françaises. Tous les autres échanges modifiés ont des nouveaux surnoms. Je vous laisse les découvrir par vous même ou aller les trouver dans le code du jeu.
 - Consultez [cette page](https://bulbapedia.bulbagarden.net/wiki/In-game_trade#Pok%C3%A9mon_Blue_\(Japan\)) pour une liste exhaustive des échanges disponibles.
 ### Prix du Casino Rocket
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/98874091-a955-4827-aa5a-521d3932ebcc" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/99b0539b-1889-4650-8cc0-817ed1b9f734" />
+
 - Les Pokémon proposés et leurs prix sont différents. Consultez la liste exhaustive sur [cette page](https://altissimo1.github.io/Main-Series/Kanto-Locations/celadon-city.html?rgby).
 
 ## Fonctionnalités hors scope
