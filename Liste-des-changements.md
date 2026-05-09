@@ -63,7 +63,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 ### Grotte Inconnue
 - La grotte inconnue a son layout des versions Rouge/Verte japonaises.
 
-# Bleue JP-FR
+## Bleue JP-FR
 ### Noms prédéfinis
 - Joueur
   - Le second nom japonais est ツネカズ *Tsunekaz*, en référence à Tsunekazu Ishihara, producteur des jeux. Comme les noms サトシ *Satoshi* (Satoshi Tajiri) qui a été traduit en SACHA et シゲル *Shigeru* (Shigeru Miyamoto) qui a été traduit en REGIS, j’ai choisi le prénom KASSIM en suivant la pratique d’essayer d’évoquer vaguement le nom original graphiquement et phonétiquement.
