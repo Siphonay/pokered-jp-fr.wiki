@@ -1,5 +1,5 @@
 # Préambule
-Cette page a pour but de lister de manière exhaustive les modifications que les versions FR-JP apportent à Pokémon Version Rouge et Pokémon Version Bleue. Tous les changements listés sur cette page prennent comme point de référence les versions françaises officielles.
+Cette page a pour but de lister de manière exhaustive les modifications que les versions JP-FR apportent à Pokémon Version Rouge et Pokémon Version Bleue. Tous les changements listés sur cette page prennent comme point de référence les versions françaises officielles.
 
 Pour comprendre les changements, il faut comprendre la timeline des sorties des jeux de cette génération de Pokémon.
 
@@ -12,7 +12,7 @@ Pour comprendre les changements, il faut comprendre la timeline des sorties des 
 - **5 octobre 1999** : sortie de Pokémon Version Rouge et Pokémon Version Bleue en Europe, y compris en France.
   - À part la langue, le contenu du jeu est identique à la localisation en anglais.
 
-La philosophie du projet Pokémon Version Rouge/Verte/Bleue FR-JP est de restaurer tout le contenu des trois jeux avant sa modification pour la localisation, comme s’ils provenaient d’un univers parallèle où ils étaient sortis simultanément en japonais et en français. J’ai essayé d’être le plus exhaustif possible, important des changements parfois obscurs et qui ont parfois pour seule trace de leur existence les différences dans le code des désassemblages de l’équipe [pret](https://pret.github.io/) et dérivés de ces derniers.
+La philosophie du projet Pokémon Version Rouge/Verte/Bleue JP-FR est de restaurer tout le contenu des trois jeux avant sa modification pour la localisation, comme s’ils provenaient d’un univers parallèle où ils étaient sortis simultanément en japonais et en français. J’ai essayé d’être le plus exhaustif possible, important des changements parfois obscurs et qui ont parfois pour seule trace de leur existence les différences dans le code des désassemblages de l’équipe [pret](https://pret.github.io/) et dérivés de ces derniers.
 
 Si vous trouvez un changement que j’ai manqué, n’hésitez pas à ouvrir une issue, pensez bien à lire la section "Hors scope" auparant.
 
