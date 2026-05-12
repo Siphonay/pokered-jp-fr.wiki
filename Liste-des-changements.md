@@ -56,7 +56,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 <br>
 <img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/31cb9950-24f4-4bf0-86ad-8b52a5905da3" />
 <img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/f06a1f74-26c9-4f0d-9f47-cc3d27c85a3c" />
-<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/2e066c0c-cda8-4f0f-80cd-a0d220ae73dc" />
+<img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/abc421ba-255d-467c-8545-fc5bc0b72491" />
 
 - Graphismes Super Game Boy
   - Bordure de Pokémon Version Verte
