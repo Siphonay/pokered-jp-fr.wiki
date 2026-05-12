@@ -75,10 +75,10 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 <img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/920ac727-5212-4828-bf44-5c49c9f98f2e" />
 
 - Les descriptions de Pokédex ont été modifiées en japonais lors du passage de Rouge/Verte à Bleue. Ce sont celles de cette dernière version qui ont été traduites dans les versions internationales de Bleue. Les descriptions de Rouge/Verte ont finalement été traduites pour la première fois de Rouge Feu. Les descriptions de Pokédex dans Rouge/Verte JP-FR sont basées sur celle de la version française de Rouge Feu, réécrites pour respecter le style et la limite de caractères de la première génération.
-<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/8ef4d79d-87a2-46ec-873d-a18bd6b6b445" />
-<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/90cae612-7afd-49c9-b14e-e750ede5b6c0" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/dae903ce-1acb-46ae-8f2a-eb84bebf54c3" />
+<img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/d91ec4c3-373d-4fc7-b722-71f20372662d" />
 
-- Dans les versions Rouge/Verte japonaises, Porygon est connu comme le Pokémon シージー *Shījī* (*CG* pour Computer Graphics), il a été changée dans la version Bleue japonaise en Pokémon バーチャル *Bācharu* (*Virtual*, Virtuel en VF). Cette catégorie a été conservée pour le reste de la série. C’est à ma connaissance le seul Pokémon qui ait jamais changé de catégorie de cette façon. Pour refléter ce changement, dans Rouge/Verte JP-FR, Porygon est de catégorie CAO (conception assistée par ordinateur).
+- Dans les versions Rouge/Verte japonaises, Porygon est connu comme le Pokémon シージー *Shījī* (*CG* pour Computer Graphics), il a été changée dans la version Bleue japonaise en Pokémon バーチャル *Bācharu* (*Virtual*, Virtuel en VF). Cette catégorie a été conservée pour le reste de la série. C’est à ma connaissance le seul Pokémon qui ait jamais changé de catégorie de cette façon. Pour refléter ce changement, dans Rouge/Verte JP-FR, Porygon est de catégorie C.A.O. (conception assistée par ordinateur).
 ### Objets
 <img width="160" height="144" alt="image" src="https://github.com/user-attachments/assets/c56b0497-082a-4243-a092-fa934559328c" />
 
