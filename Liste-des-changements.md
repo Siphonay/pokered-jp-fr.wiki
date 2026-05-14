@@ -161,4 +161,9 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
   - Rouge/Verte/Bleue JP-FR ↔️ Rouge/Bleue FR
   - Rouge/Verte/Bleue JP-FR ↔️ Or/Argent/Cristal FR
 - Comme les versions officielles, les versions Rouge/Verte/Bleue JP-FR devraient pouvoir communiquer avec les versions de toutes les autres langues sauf japonaises.
-- La compatibilité avec Pokémon Stadium, des versions Console Virtuelle, et avec le Poké Transfert n’a pas été testée.
+<img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/f74876d1-4d91-49cb-95cb-fa20f762f389" />
+<img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/5d7ae0f7-6346-4f0f-8394-2aa4936b16b8" />
+<img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/8928372b-7a8d-470f-bc73-279575b93b34" />
+
+- Les versions JP-FR sont compatibles avec Pokémon Stadium, sauf pour la Tour Game Boy. Avec la version Verte, vous aurez un écran qui vous dit que le Transfer Pak n’est pas branché correctement, et avec les versions Rouge/Bleue, vous vous retrouverez softlock sur un écran de chargement.
+- La compatibilité avec les versions Console Virtuelle, et avec le Poké Transfert n’a pas été testée.
