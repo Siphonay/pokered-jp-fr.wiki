@@ -164,6 +164,7 @@ L’inspiration pour ce projet me vient de ma fascination pour ces versions japo
 <img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/f74876d1-4d91-49cb-95cb-fa20f762f389" />
 <img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/5d7ae0f7-6346-4f0f-8394-2aa4936b16b8" />
 <img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/8928372b-7a8d-470f-bc73-279575b93b34" />
+<img width="384" height="288" alt="image" src="https://github.com/user-attachments/assets/d8311ae7-1887-485b-9b05-72d77e18eba7" />
 
-- Les versions JP-FR sont compatibles avec Pokémon Stadium, sauf pour la Tour Game Boy. Avec la version Verte, vous aurez un écran qui vous dit que le Transfer Pak n’est pas branché correctement, et avec les versions Rouge/Bleue, vous vous retrouverez softlock sur un écran de chargement.
+- Les versions JP-FR sont compatibles avec Pokémon Stadium et Stadium 2, sauf pour la Tour GB. Avec la version Verte, vous aurez un écran qui vous dit que le Transfer Pak n’est pas branché correctement, et avec les versions Rouge/Bleue, vous vous retrouverez softlock sur un écran de chargement.
 - La compatibilité avec les versions Console Virtuelle, et avec le Poké Transfert n’a pas été testée.
